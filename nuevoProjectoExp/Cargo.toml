@@ -1,0 +1,22 @@
+[package]
+name = "inventario_taller"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = "0.2.2"
+gpui-component = "0.5.0"
+rusqlite = { version = "0.32", features = ["bundled"] }
+printpdf = "0.7"
+chrono = "0.4"
+anyhow = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+codegen-units = 1
+
+[patch.crates-io]
+xattr = { path = "vendor_xattr" }
+

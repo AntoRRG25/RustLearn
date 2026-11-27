@@ -1,0 +1,26 @@
+# Artefactos de compilación de Rust (pesa varios GB, se regenera con `cargo run` o `cargo build`)
+/target/
+
+# Base de datos SQLite local generada al ejecutar la app (se recrea sola con los datos iniciales)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Reportes PDF generados por el usuario
+*.pdf
+
+# Capturas de pantalla o imágenes sueltas de prueba en la raíz
+/*.jpg
+/*.jpeg
+/*.png
+
+# Archivos temporales del sistema o editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
